@@ -48,4 +48,14 @@ export function tintColor(id) {
     return TINTS_COLOR[id] ?? null;
 }
 
+export const BAND_FILL = "#000000";
+
+export function bandColor(id) {
+    return id === 5 ? 6 : id;
+}
+
+export function bandTint(id) {
+    return tintColor(bandColor(id));
+}
+
 export const idColor = Object.keys(NAMES_COLOR).map(Number);
